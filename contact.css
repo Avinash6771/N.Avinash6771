@@ -1,0 +1,36 @@
+body{
+    background-image: url(pen.avif);
+    background-repeat: no-repeat;
+    background-size: 1200px 500px;
+}
+form{
+    border: solid 1px;
+    width: 500px;
+    margin-left: 40px;
+    padding-left: 20px;
+}
+label{
+    font-size: 22px;
+    color: black;
+    font-weight: bold;
+}
+input{
+    height: 40px;
+    width: 200px;
+    border-radius: 20px;
+}
+textarea{
+    height: 150px;
+    width: 200px;
+}
+button{
+    height: 40px;
+    width: 90px;
+    background-color: chartreuse;
+    font-size: large;
+    border-radius: 30px;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+}
